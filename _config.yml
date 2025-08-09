@@ -22,8 +22,8 @@ repository               : "zddkjmuner/zddkjmuner.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  avatar           : "zddkj.jpg" # filename of avatar image placed in /images/, e.g. "avatar.png"
+  name             : "Dingding Zheng"
   pronouns         : # example: "she/her"  
   bio              : "Software Enigineer @ Mercedes-Benz, UPenn graduate"
   location         : "Shanghai, China"
